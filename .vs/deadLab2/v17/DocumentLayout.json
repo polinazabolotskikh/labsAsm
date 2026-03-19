@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\belyipesez\\source\\repos\\deadLab2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4FDC9B9D-2A4B-4683-B2E2-8B0DC1AFB1FE}|deadLab2\\deadLab2.vcxproj|C:\\Users\\belyipesez\\source\\repos\\deadLab2\\deadLab2\\lab2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4FDC9B9D-2A4B-4683-B2E2-8B0DC1AFB1FE}|deadLab2\\deadLab2.vcxproj|solutionrelative:deadLab2\\lab2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab2.cpp",
+              "DocumentMoniker": "C:\\Users\\belyipesez\\source\\repos\\deadLab2\\deadLab2\\lab2.cpp",
+              "RelativeDocumentMoniker": "deadLab2\\lab2.cpp",
+              "ToolTip": "C:\\Users\\belyipesez\\source\\repos\\deadLab2\\deadLab2\\lab2.cpp",
+              "RelativeToolTip": "deadLab2\\lab2.cpp",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-06T08:21:36.092Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
